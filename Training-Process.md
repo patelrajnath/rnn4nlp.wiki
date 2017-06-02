@@ -10,4 +10,6 @@ This is useful when you have prepared data for training.
 
 --data_train
 
+This switch is used to specify the training data. For quality estimation, this could be source, target, and alignment files as shared in WMT shared-task.
+
 
