@@ -10,6 +10,28 @@ This is useful when you have prepared data for training.
 
 --data_train
 
-This switch is used to specify the training data. For quality estimation, this could be source, target, and alignment files as shared in WMT shared-task.
+This switch is used to specify the training data. For quality estimation, this could be the source, target, and alignment files as shared in WMT shared-task. For tagging, it could be source text only. 
+
+--data_train_y
+
+This is used to specify the labels. In QE task, this should be the word level quality tags. In pos tagging, this should be the word level part-of-speech tags. 
+
+--data_test
+
+Similar to --data_train switch
+
+--data_test_y
+
+Similar to --data_train_y
+
+--data_valid
+
+Similar to --data_train 
+
+--data_valid_y
+
+Similar to --data_train_y
+
+
 
 
