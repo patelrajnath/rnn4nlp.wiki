@@ -12,5 +12,7 @@
 |--data_valid_y | Similar to --data_train_y |
 |--dictionaries | To specify the word dictionaries. This must be a JSON file containing word and corresponding integer id. For the bilingual model of QE task, one must provide both source and target dictionaries.|
 |--label2indx | This is used to specifying the system output labels. It similar to the --dictionaries switch except it is for the output tags. |
-|--character2index | This is required when you are using --use_char switch |
-|--
+|--use_char | To enable the models to use word character feature |
+|--character2index | Character level dictionary similar to word dictionaries. This is required when you are using --use_char switch |
+|--pretrain | Enable the switch if you have pre-trained word embedding |
+|--embeddings | Provide trained word embeddings. Currently, the system accepts only word2vec (text) trained models. |
